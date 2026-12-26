@@ -45,7 +45,7 @@ California Housing Dataset from Scikit-learn.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/sathwika-terala/California-House-Price-Prediction.git
+https://github.com/sathwika-terala/California-House-Price-Prediction.git
 ```
 
 ### 2. Install dependencies
